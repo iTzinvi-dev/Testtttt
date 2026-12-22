@@ -4,7 +4,7 @@ An offline-friendly Android app for exploring the chemical elements, built with 
 
 ## Download
 
-Download **Periodic Table.apk** from the [latest GitHub Release](https://github.com/AnTheNoob/PeriodicTableAndroid/releases/latest) and install it on an Android device. The APK in the release is the supplied app binary.
+Download **Periodic.Table.apk** from the [latest GitHub Release](https://github.com/iTzinvi-dev/Testtttt/releases/latest) and install it on an Android device. The APK in the release is built from this source.
 
 ## Features
 
